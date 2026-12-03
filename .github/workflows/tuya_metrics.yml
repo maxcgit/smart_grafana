@@ -2,7 +2,7 @@ name: Collect Tuya Plug Metrics
 
 on:
   schedule:
-    - cron: '*/2 * * * *' 
+    - cron: '*/5 * * * *' 
   workflow_dispatch:      # Дозволяє запускати вручну кнопкою в інтерфейсі GitHub
 
 jobs:
